@@ -1,54 +1,32 @@
-# HW06 — JavaScript Intermediate
+# HW06 - JavaScript intermedio
 
-**Week 6 · DSAW · Universidad de La Sabana**
+Proyecto CineHub para DSAW, Universidad de La Sabana. Esta entrega implementa una cartelera dinámica para que los usuarios encuentren una película y organicen su salida al cine.
 
-## Objective
+## Funcionalidades
 
-Demonstrate command of modern array methods by building a filterable list UI over a real dataset.
+- Catálogo de 20 películas con título, género, calificación, duración, cine, formato, año y póster.
+- Búsqueda en tiempo real por título.
+- Filtros independientes por género, cine y formato.
+- Orden por título A-Z, título Z-A, calificación y duración; el orden conserva los filtros activos.
+- Panel de estadísticas con total de películas, promedio de calificación y conteo por género.
+- Modo oscuro persistente y acceso rápido al buscador con `Ctrl + K`.
 
-## Deliverables
+## Métodos de arreglos
 
-### Dataset
+`app.js` usa `filter()` para seleccionar películas, `map()` para crear las tarjetas y opciones de filtros, y `reduce()` para construir las estadísticas y valores únicos de los selectores. No usa ciclos `for` ni `forEach`.
 
-Create a dataset of **at least 20 items** with **at least 3 properties** relevant to your project.
-Examples: a list of posts with `{ title, category, date, author }`, inventory with `{ name, type, price, available }`.
+## Archivos principales
 
-Store it as a JS object or importable file — not hardcoded as HTML.
+```text
+index.html       Interfaz de la cartelera
+data.js          Dataset de películas
+app.js           Renderizado, filtros, ordenamiento y estadísticas
+styles/          Estilos de CineHub
+images/          Pósteres locales de las 20 películas del catálogo
+REFLECTION.md    Decisión técnica sobre reduce()
+AI-LOG.md        Registro de asistencia de IA
+```
 
-### Filterable UI (`index.html`)
+## Publicación
 
-- Real-time search that filters as the user types
-- Filters by at least 3 different properties (dropdowns, checkboxes, or whatever fits)
-- Results update without reloading the page
-
-**Code requirements:**
-- `map`, `filter`, and `reduce` must each appear at least once
-- No `for` loops where an array method would work better
-- ES6+: `const`/`let`, arrow functions, destructuring, template literals
-
-### `REFLECTION.md`
-
-Explain specifically why you used `reduce` instead of `forEach` for **one concrete operation** you implemented. Show the code for both versions and argue which is clearer and why.
-
-## Layer 2
-
-Add a stats panel computed with `reduce`: total item count, average of a numeric value, or a count grouped by category.
-
-## AI Log (`AI-LOG.md`)
-
-- Did you ask AI to write the `reduce`? If yes, could you explain afterwards how it works?
-- Which array method was hardest to understand?
-
-## Deployment
-
-GitHub Pages.
-
-## Autograding
-
-The pipeline will check:
-- ✅ `index.html`, `REFLECTION.md` are present
-- ✅ ESLint passes with no errors
-- ✅ GitHub Pages responds
-- ✅ map/filter/reduce usage, real-time search, 3 filters, technical reflection (reviewed by Claude)
-
-> **Submission rule:** If it is not deployed and public, it cannot be graded.
+El repositorio debe publicarse con GitHub Pages para la calificación. Después de confirmar y subir los cambios, la dirección del proyecto será la que GitHub Pages muestre en la sección **Settings > Pages** del repositorio.

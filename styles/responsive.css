@@ -1,0 +1,605 @@
+/* =========================================================
+   CINEHUB — RESPONSIVE CSS
+   Mobile-first
+   ========================================================= */
+
+
+/* =========================================================
+   MOBILE
+   Menos de 640px
+   ========================================================= */
+
+@media (max-width: 639px) {
+
+  /* HEADER */
+
+  .site-header {
+    align-items: flex-start;
+
+    padding: 0.9rem 1rem;
+  }
+
+  .logo {
+    font-size: 1.6rem;
+  }
+
+  .nav {
+    width: 100%;
+  }
+
+  .nav-list {
+    width: 100%;
+
+    flex-direction: column;
+    align-items: stretch;
+
+    gap: 0.25rem;
+  }
+
+  .nav-list a {
+    width: 100%;
+
+    padding: 0.6rem 0.7rem;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    min-height: 65vh;
+
+    padding: 3.5rem 1.25rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(2.1rem, 11vw, 3rem);
+
+    line-height: 1.05;
+  }
+
+  .hero p {
+    font-size: 0.98rem;
+
+    line-height: 1.7;
+  }
+
+
+  /* SEARCH */
+
+  .search-form {
+    max-width: 100%;
+  }
+
+  .search-form input {
+    min-height: 48px;
+  }
+
+  .search-form .btn {
+    width: 100%;
+  }
+
+
+  /* BUTTONS */
+
+  .btn {
+    width: 100%;
+
+    min-height: 46px;
+
+    align-self: stretch;
+  }
+
+  .btn-secondary {
+    width: 100%;
+  }
+
+
+  /* SECTIONS */
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup,
+  .faq {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+  }
+
+
+  /* MOVIES */
+
+  .movie-grid {
+    grid-template-columns: 1fr;
+
+    gap: 1rem;
+  }
+
+  .movie-card {
+    padding: 0.85rem;
+  }
+
+  .movie-card img {
+    max-height: 520px;
+  }
+
+
+  /* TEAM */
+
+  .team-grid {
+    grid-template-columns: 1fr;
+
+    gap: 1rem;
+  }
+
+  .team-card {
+    padding: 1.25rem;
+  }
+
+
+  /* FORMS */
+
+  .signup-form {
+    max-width: 100%;
+  }
+
+  .field input,
+  .field select,
+  .field textarea {
+    min-height: 46px;
+  }
+
+
+  /* PLAN */
+
+  .plan-card {
+    padding: 1.15rem;
+  }
+
+  .plan-info-item {
+    flex-direction: column;
+
+    gap: 0.2rem;
+  }
+
+  .plan-actions {
+    flex-direction: column;
+  }
+
+  .plan-actions .btn {
+    width: 100%;
+  }
+
+
+  /* RESPUESTAS */
+
+  .response-group {
+    flex-direction: column;
+  }
+
+  .response-btn {
+    width: 100%;
+  }
+
+
+  /* FOOTER */
+
+  .site-footer {
+    padding: 2rem 1rem;
+  }
+
+}
+
+
+/* =========================================================
+   SMALL TABLET
+   640px - 767px
+   ========================================================= */
+
+@media (min-width: 640px) and (max-width: 767px) {
+
+  .site-header {
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 1.5rem;
+  }
+
+  .nav-list {
+    gap: 0.5rem;
+  }
+
+  .hero {
+    padding: 4rem 2rem;
+
+    min-height: 60vh;
+  }
+
+  .hero h1 {
+    font-size: 3rem;
+  }
+
+  .movie-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .team-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+}
+
+
+/* =========================================================
+   TABLET
+   768px - 1024px
+   ========================================================= */
+
+@media (min-width: 768px) and (max-width: 1024px) {
+
+  /* HEADER */
+
+  .site-header {
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 1.5rem;
+
+    padding: 1rem 2rem;
+  }
+
+  .nav-list {
+    gap: 0.75rem;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    min-height: 62vh;
+
+    padding: 5rem 2.5rem;
+  }
+
+  .hero h1 {
+    max-width: 800px;
+
+    font-size: clamp(3rem, 6vw, 4rem);
+  }
+
+  .hero p {
+    max-width: 42rem;
+
+    font-size: 1.05rem;
+  }
+
+
+  /* SEARCH */
+
+  .search-form {
+    max-width: 38rem;
+  }
+
+
+  /* MOVIES */
+
+  .movie-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+
+  /* TEAM */
+
+  .team-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+
+  /* SECTIONS */
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup,
+  .faq {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+
+
+  /* PLAN */
+
+  .plan-card {
+    max-width: 700px;
+
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+}
+
+
+/* =========================================================
+   LAPTOP
+   1025px - 1279px
+   ========================================================= */
+
+@media (min-width: 1025px) and (max-width: 1279px) {
+
+  /* HEADER */
+
+  .site-header {
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 3rem;
+  }
+
+  .nav-list {
+    gap: 1rem;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    min-height: 68vh;
+
+    padding: 5rem 3rem;
+  }
+
+  .hero h1 {
+    max-width: 900px;
+
+    font-size: clamp(3.5rem, 5vw, 4.5rem);
+  }
+
+
+  /* MOVIES */
+
+  .movie-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+  }
+
+
+  /* TEAM */
+
+  .team-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+
+  /* SECTIONS */
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup,
+  .faq {
+    padding-left: 3rem;
+    padding-right: 3rem;
+  }
+
+}
+
+
+/* =========================================================
+   DESKTOP
+   1280px - 1535px
+   ========================================================= */
+
+@media (min-width: 1280px) {
+
+  /* HEADER */
+
+  .site-header {
+    flex-direction: row;
+
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 1rem 4rem;
+  }
+
+  .nav-list {
+    gap: 1.25rem;
+  }
+
+
+  /* HERO */
+
+  .hero {
+    min-height: 70vh;
+
+    padding: 6rem 4rem;
+  }
+
+  .hero h1 {
+    max-width: 1000px;
+
+    font-size: clamp(4rem, 5vw, 5.2rem);
+  }
+
+  .hero p {
+    max-width: 48rem;
+
+    font-size: 1.15rem;
+  }
+
+
+  /* MOVIES */
+
+  .movie-grid {
+    grid-template-columns:
+      repeat(3, minmax(0, 1fr));
+
+    gap: 1.75rem;
+  }
+
+
+  /* TEAM */
+
+  .team-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 1.75rem;
+  }
+
+
+  /* SECTIONS */
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+  .faq {
+    padding-left: 4rem;
+    padding-right: 4rem;
+  }
+
+
+  /* MOVIE IMAGES */
+
+  .movie-card img {
+    max-height: 480px;
+  }
+
+}
+
+
+/* =========================================================
+   LARGE DESKTOP
+   1536px +
+   ========================================================= */
+
+@media (min-width: 1536px) {
+
+  .site-header {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+
+  .hero {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+
+  .faq {
+    padding-left: 6rem;
+    padding-right: 6rem;
+  }
+
+}
+
+
+/* =========================================================
+   ORIENTACIÓN HORIZONTAL EN CELULAR
+   ========================================================= */
+
+@media (max-width: 767px) and (orientation: landscape) {
+
+  .hero {
+    min-height: auto;
+
+    padding-top: 3rem;
+    padding-bottom: 3rem;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+}
+
+
+/* =========================================================
+   PANTALLAS MUY PEQUEÑAS
+   ========================================================= */
+
+@media (max-width: 380px) {
+
+  .site-header {
+    padding: 0.8rem;
+  }
+
+  .logo {
+    font-size: 1.45rem;
+  }
+
+  .hero {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  #populares,
+  #peliculas,
+  #equipo,
+  #funcionamiento,
+  #registro,
+  .signup,
+  .faq {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .movie-card {
+    padding: 0.75rem;
+  }
+
+}
+
+
+/* =========================================================
+   REDUCCIÓN DE MOVIMIENTO
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+
+    transition-duration: 0.01ms !important;
+  }
+
+}
