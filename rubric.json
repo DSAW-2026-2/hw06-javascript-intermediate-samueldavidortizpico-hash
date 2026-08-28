@@ -4,14 +4,16 @@
   "structure": {
     "maxPoints": 20,
     "requiredFiles": [
-      { "path": "index.html", "description": "Filterable list UI", "points": 6 },
-      { "path": "REFLECTION.md", "description": "Written explanation of why reduce is more powerful than forEach for a specific operation", "points": 6 }
+      { "path": "index.html", "description": "Filterable list UI", "points": 5 },
+      { "path": "data.js", "description": "Dataset with 20 or more items", "points": 5 },
+      { "path": "app.js", "description": "Rendering with array methods", "points": 5 },
+      { "path": "REFLECTION.md", "description": "Technical reflection about reduce", "points": 5 }
     ],
     "requiredFolders": []
   },
   "quality": {
     "maxPoints": 20,
-    "checks": ["eslint"]
+    "checks": ["eslint", "htmlhint", "stylelint"]
   },
   "deployment": {
     "maxPoints": 20,
@@ -19,13 +21,13 @@
   },
   "acceptance": {
     "maxPoints": 40,
-    "sourcePaths": ["index.html", "REFLECTION.md"],
+    "sourcePaths": ["index.html", "data.js", "app.js", "REFLECTION.md", "AI-LOG.md"],
     "criteria": [
-      "The dataset contains at least 20 items with at least 3 filterable properties, loaded from a JS object or JSON file — not hardcoded as HTML",
-      "Array methods map, filter, and reduce are each used at least once in the JavaScript code — not replaced with for loops",
-      "A real-time search input filters the displayed items as the user types, with no need to press a button",
-      "The user can filter items by at least 3 different properties (e.g., category, date, status) with visible filter controls",
-      "REFLECTION.md contains a specific, technically correct explanation of why reduce was more appropriate than forEach for at least one operation the student implemented"
+      "The UI has real-time search and at least three filters that update without reloading the page",
+      "app.js uses map, filter and reduce for rendering and calculations, without for loops",
+      "The sort controls support A-Z, Z-A and a numeric order while keeping the active filters",
+      "The dataset has at least 20 items with three or more visible properties each",
+      "REFLECTION.md explains why reduce was chosen over forEach and AI-LOG.md documents the use of AI"
     ]
   }
 }
